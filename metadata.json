@@ -1,0 +1,6 @@
+{
+  "name": "Portal RNC - Gestor de Não Conformidades",
+  "description": "Portal completo para preenchimento, fluxo de aprovação e assinatura eletrônica de Relatórios de Não Conformidade (RNC) com perfis de Notificante, Notificado e Cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
